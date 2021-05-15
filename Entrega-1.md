@@ -1,6 +1,6 @@
 # Diagrama de casos de uso
 
-![Diagrama](https://github.com/BrianLeoGoldman/CooperAR-Doc/blob/main/Entrega%201/Diagrama%20de%20casos%20de%20uso.png)
+![Diagrama_Casos_Uso](https://github.com/BrianLeoGoldman/CooperAR-Doc/blob/main/Entrega%201/Diagrama%20de%20casos%20de%20uso.png)
 
 ## Un usuario crea su perfil de usuario
 Con esta funcionalidad un usuario agrega al sistema un perfil a partir del cual trabajar con proyectos y tareas.
@@ -44,8 +44,8 @@ Con esta funcionalidad un usuario se asigna a sí mismo una tarea de la que no s
 2. El sistema asigna al usuario como trabajador de esa tarea y cambia el estado de la tarea
 
 
-
 # Diagrama de arquitectura
 
+![Diagrama_Arquitectura](https://github.com/BrianLeoGoldman/CooperAR-Doc/blob/main/Entrega%201/Diagrama%20de%20arquitectura.jpg)
 
 # Modelo de entidades
