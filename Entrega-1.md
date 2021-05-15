@@ -48,4 +48,6 @@ Con esta funcionalidad un usuario se asigna a sí mismo una tarea de la que no s
 
 ![Diagrama_Arquitectura](https://github.com/BrianLeoGoldman/CooperAR-Doc/blob/main/Entrega%201/Diagrama%20de%20arquitectura.jpg)
 
-# Modelo de entidades
+# Modelo de objetos
+
+![Diagrama_Objetos](https://github.com/BrianLeoGoldman/CooperAR-Doc/blob/main/Entrega%201/Modelo%20de%20Objetos.jpg)
