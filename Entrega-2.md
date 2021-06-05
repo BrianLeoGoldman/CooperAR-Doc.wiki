@@ -74,4 +74,4 @@ Con esta funcionalidad el administrador de una tarea la cancela e impide que otr
 
 # Modelo de objetos
 
-![Diagrama_Objetos]
+![Diagrama_Objetos](https://github.com/BrianLeoGoldman/CooperAR-Doc/blob/main/Entrega%202/Modelo%20de%20Objetos.jpg)
