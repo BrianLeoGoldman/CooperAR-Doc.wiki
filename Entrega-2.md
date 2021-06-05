@@ -68,6 +68,18 @@ Con esta funcionalidad el administrador de una tarea la cancela e impide que otr
 1. El usuario hace click en el botón “Cancelar” en la ventana de una tarea de la que es administrador y que este disponible o completa
 2. El sistema cambia el estado de la tarea
 
+## Un usuario carga archivos a un proyecto del que es administrador
+Con esta funcionalidad el administrador de proyecto puede agregar archivos al mismo
+1. El usuario hace click en el botón “Cargar nuevo archivo” en la ventana de un proyecto del que es administrador
+2. El usuario selecciona el archivo a cargar y hace click en el botón "Aceptar"
+2. El sistema carga el archivo como parte del proyecto y muestra el nombre del archivo en la vista del proyecto
+
+## Un usuario carga archivos a una tarea de la que es administrador
+Con esta funcionalidad el administrador de la tarea puede agregar archivos a la misma
+1. El usuario hace click en el botón “Cargar nuevo archivo” en la ventana de una tarea de la que es administrador
+2. El usuario selecciona el archivo a cargar y hace click en el botón "Aceptar"
+2. El sistema carga el archivo como parte de la tarea y muestra el nombre del archivo en la vista de la tarea
+
 # Diagrama de arquitectura
 
 ![Diagrama_Arquitectura](https://github.com/BrianLeoGoldman/CooperAR-Doc/blob/main/Entrega%202/Diagrama%20de%20arquitectura.jpg)
