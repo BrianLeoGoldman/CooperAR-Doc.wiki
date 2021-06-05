@@ -70,7 +70,7 @@ Con esta funcionalidad el administrador de una tarea la cancela e impide que otr
 
 # Diagrama de arquitectura
 
-![Diagrama_Arquitectura]
+![Diagrama_Arquitectura] (https://github.com/BrianLeoGoldman/CooperAR-Doc/blob/main/Entrega%202/Diagrama%20de%20arquitectura.jpg)
 
 # Modelo de objetos
 
