@@ -43,19 +43,14 @@ Con esta funcionalidad un usuario se asigna a sí mismo una tarea de la que no s
 1. El usuario hace click en el botón “Asignar” en la ventana de una tarea de la que no sea administrador y que no tenga a alguien asignado
 2. El sistema asigna al usuario como trabajador de esa tarea, cambia el estado de la tarea y envia una notificacion al administrador
 
-## Un usuario desasigna a otro usuario que esta trabajando en una tarea propia
-Con esta funcionalidad un usuario desasigna a otro usuario ya asignado a una tarea que se encuentra en estado en curso
-1. El usuario hace click en el botón “Desasignar” en la ventana de una tarea de la que es administrador y que tiene a alguien asignado
-2. El sistema desasigna al usuario que esta trabajando en esa tarea, cambia el estado de la tarea y envia una notificacion al usuario desasignado
-
 ## Un usuario marca como completa una tarea que estaba en curso
 Con esta funcionalidad un usuario avisa al administrador de una tarea que el trabajo de la misma ya esta realizado
 1. El usuario hace click en el botón “Completar” en la ventana de una tarea de la que no es administrador y a la que esta asignado
 2. El sistema cambia el estado de la tarea y envia una notificacion al administrador de la tarea
 
 ## Un usuario modifica el estado de una tarea de la que es administrador
-Con esta funcionalidad el administrador de una tarea puede aprobar, desaprobar o cancelar una tarea asignada
-1. El usuario hace click en el botón "Aprobar", "Desaprobar” o “Cancelar” en la ventana de una tarea de la que es administrador
+Con esta funcionalidad el administrador de una tarea puede aprobar, desaprobar, desasignar o cancelar una tarea asignada
+1. El usuario hace click en el botón "Aprobar", "Desaprobar”, "Desasignar" o “Cancelar” en la ventana de una tarea de la que es administrador
 2. El sistema cambia el estado de la tarea y notifica por mail del cambio de estado al usuario que la tenia asignada
 
 ## Un usuario carga archivos a un proyecto del que es administrador
