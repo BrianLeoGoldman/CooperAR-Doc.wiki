@@ -57,13 +57,27 @@ Con esta funcionalidad el administrador de una tarea puede aprobar, desaprobar, 
 Con esta funcionalidad el administrador de proyecto puede agregar archivos al mismo
 1. El usuario hace click en el botón “Cargar nuevo archivo” en la ventana de un proyecto del que es administrador
 2. El usuario selecciona el archivo a cargar y hace click en el botón "Aceptar"
-2. El sistema carga el archivo como parte del proyecto y muestra el nombre del archivo en la vista del proyecto
+3. El sistema carga el archivo como parte del proyecto y muestra el nombre del archivo en la vista del proyecto
 
 ## Un usuario carga archivos a una tarea de la que es administrador
 Con esta funcionalidad el administrador de la tarea puede agregar archivos a la misma
 1. El usuario hace click en el botón “Cargar nuevo archivo” en la ventana de una tarea de la que es administrador
 2. El usuario selecciona el archivo a cargar y hace click en el botón "Aceptar"
-2. El sistema carga el archivo como parte de la tarea y muestra el nombre del archivo en la vista de la tarea
+3. El sistema carga el archivo como parte de la tarea y muestra el nombre del archivo en la vista de la tarea
+
+## Un usuario solicita una carga de fondos
+Con esta funcionalidad el usuario crea un pedido para cargar fondos en su perfil
+1. El usuario hace click en el botón “+” al lado de sus fondos en su ventana de perfil
+2. El usuario completa el monto a solicitar y carga un comprobante del estado de su cuenta bancaria y un comprobante del recibo de deposito
+3. El usuario hace click en el botón "Cargar"
+4. El sistema crea un nuevo pedido de carga en estado ABIERTO
+
+## El administrador del sistema aprueba o rechaza un pedido de carga de fondos
+Con esta funcionalidad el administrador del sistema acepta o rechaza un pedido de fondos en base a los comprobantes sumunistrados
+1. El administrador se loguea a la aplicacion
+2. El administrador hace click en el nombre de los comprobantes de cada pedido para visualizarlos
+3. El administrador hace click en el botón "APROBAR" o "RECHAZAR" de un pedido de carga
+4. El sistema cambia el estado del pedido de carga a APROBADO o RECHAZADO, notifica al usuario que lo solicito y de ser necesario carga los fondos
 
 # Diagrama de arquitectura
 
